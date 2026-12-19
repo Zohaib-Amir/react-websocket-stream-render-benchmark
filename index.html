@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebSocket stream render benchmark</title>
+    <style>
+      body { font: 14px system-ui, sans-serif; margin: 24px; }
+      .note { color: #555; }
+      nav { display: flex; gap: 12px; margin-bottom: 12px; }
+      #filter { width: 240px; padding: 4px; margin-bottom: 8px; }
+      .viewport { width: 480px; overflow-y: auto; border: 1px solid #ccc; }
+      .viewport > div { position: relative; }
+      .row { position: absolute; left: 0; right: 0; height: 24px; display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; padding: 0 8px; font-variant-numeric: tabular-nums; }
+      .head { position: static; width: 480px; box-sizing: border-box; font-weight: 600; }
+      .up { color: #08660b; }
+      .down { color: #b00020; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
